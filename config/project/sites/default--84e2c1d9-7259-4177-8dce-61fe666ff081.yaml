@@ -1,0 +1,8 @@
+baseUrl: $PRIMARY_SITE_URL
+handle: default
+hasUrls: true
+language: en
+name: 'My Craft'
+primary: true
+siteGroup: c7a730d9-84c4-4957-bd71-205353090930 # My Craft
+sortOrder: 1

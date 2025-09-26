@@ -1,0 +1,47 @@
+fieldLayouts:
+  3558f072-401b-48de-ae45-13fa256a1aa3:
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 04bf8860-8f63-4296-9871-82ddd763a932
+            userCondition: null
+            warning: null
+            width: 100
+        name: Content
+        uid: ad5fa625-c6a6-4015-aff3-3986e2984e3f
+        userCondition: null
+handle: homepage
+hasTitleField: false
+name: Homepage
+section: 5532fce7-a416-4160-8edb-8cb6e1011f7d # Homepage
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+sortOrder: 1
+titleFormat: '{section.name|raw}'
+titleTranslationKeyFormat: null
+titleTranslationMethod: site

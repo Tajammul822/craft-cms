@@ -1,0 +1,24 @@
+dateModified: 1758811613
+email:
+  fromEmail: admin@admin.com
+  fromName: 'My Craft'
+  transportType: craft\mail\transportadapters\Sendmail
+meta:
+  __names__:
+    84e2c1d9-7259-4177-8dce-61fe666ff081: 'My Craft' # My Craft
+    5532fce7-a416-4160-8edb-8cb6e1011f7d: Homepage # Homepage
+    c7a730d9-84c4-4957-bd71-205353090930: 'My Craft' # My Craft
+    d9316eca-9677-4c82-a6d0-e1a22759679f: Common # Common
+    fdf76782-500e-47b2-86f7-3f192ec3cd3d: Homepage # Homepage
+system:
+  edition: solo
+  live: true
+  name: 'My Craft'
+  schemaVersion: 4.15.0.0
+  timeZone: America/Los_Angeles
+users:
+  allowPublicRegistration: false
+  defaultGroup: null
+  photoSubpath: null
+  photoVolumeUid: null
+  requireEmailVerification: true
